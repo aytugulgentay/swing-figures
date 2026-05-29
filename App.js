@@ -60,9 +60,6 @@ export default function App() {
           <Text style={styles.subtitle}>
             Lindy Hop / East Coast temelli kısa dersler, ritim ipuçları ve pratik planları.
           </Text>
-          <TouchableOpacity style={styles.primaryButton} activeOpacity={0.85}>
-            <Text style={styles.primaryButtonText}>İlk derse başla</Text>
-          </TouchableOpacity>
         </View>
 
         <View style={styles.sectionHeader}>
@@ -141,18 +138,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     lineHeight: 24,
     marginBottom: 22,
-  },
-  primaryButton: {
-    alignSelf: 'flex-start',
-    backgroundColor: '#EF4444',
-    paddingHorizontal: 18,
-    paddingVertical: 13,
-    borderRadius: 999,
-  },
-  primaryButtonText: {
-    color: '#FFFFFF',
-    fontSize: 16,
-    fontWeight: '800',
   },
   sectionHeader: {
     flexDirection: 'row',
